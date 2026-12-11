@@ -8,7 +8,7 @@ license = "Apache-2.0"
 ferrous-opencc = "0.4"
 serde = { version = "1", features = ["derive"] }
 toml = "1.2"
-walkdir = "2"
+walkdir = "3"
 zip = { version = "9", default-features = false, features = ["deflate"] }
 chardetng = "1.0"
 encoding_rs = "0.8"
